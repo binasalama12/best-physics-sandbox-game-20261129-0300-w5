@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosmoforge: Gravity Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud">
+  <div class="brand"><strong>Cosmoforge</strong><span>Gravity Lab</span></div>
+  <nav id="tools" aria-label="Tools"></nav>
+  <div class="group"><span class="caption">Scenes</span><nav id="presets"></nav></div>
+  <div class="group"><span class="caption">Challenges</span><nav id="challenges"></nav></div>
+  <div class="controls">
+    <span id="stats">Bodies: 0</span>
+    <span id="challengeStatus"></span>
+    <button id="pauseBtn" type="button">Pause</button>
+    <button id="resetBtn" type="button">Reset</button>
+    <button id="soundBtn" type="button">Sound: On</button>
+  </div>
+  <p class="help">Keys 1-7 pick a tool. Tether: click two bodies. Rocket: drag and release. Well: click a well to toggle it. Space pauses.</p>
+</header>
+<main><canvas id="stage" width="1280" height="800"></canvas></main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
